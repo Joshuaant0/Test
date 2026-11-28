@@ -1,0 +1,79 @@
+
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <script>
+        function validateForm()
+        {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+
+            if(name == "")
+            {
+                alert("Please enter your name");
+                return false;
+            }
+
+            if(email == "")
+            {
+                alert("Please enter your email");
+                return false;
+            }
+
+            if(password.length < 6)
+            {
+                alert("Password must contain at least 6 characters");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Student Registration</h1>
+
+    <a href="home.html">Home</a> 
+    <a href="details.html">Student Details</a>
+
+    <hr>
+
+    <form onsubmit="return validateForm()">
+
+        Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Email:
+        <input type="text" id="email">
+        <br><br>
+
+        Password:
+        <input type="password" id="password">
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        Course:
+        <select>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>BSc</option>
+            <option>BCom</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>
